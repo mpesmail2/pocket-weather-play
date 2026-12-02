@@ -1,6 +1,7 @@
 /* Persistent immutable assets only; each GitHub Pages repository has its own scope. */
 const CACHE = 'pocket-weather-github-v1:' + self.registration.scope;
 const BASE = new URL(self.registration.scope).pathname;
+const PACK = /^(game|world-[2-6])-[a-f0-9]{64}\.pck(?:\.gz)?$/;
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', event => {
@@ -15,8 +16,8 @@ self.addEventListener('fetch', event => {
     }
     if (url.search) return;
     const name = url.pathname.slice(BASE.length);
-    const immutable = /^engine-[a-f0-9]{12}\.(wasm|js|audio\.worklet\.js|audio\.position\.worklet\.js)$/.test(name) ||
-        /^game-[a-f0-9]{64}\.pck(?:\.gz)?$/.test(name);
+    const pack = name.match(PACK);
+    const immutable = /^engine-[a-f0-9]{12}\.(wasm|js|audio\.worklet\.js|audio\.position\.worklet\.js)$/.test(name) || pack;
     if (!immutable) return;
     event.respondWith((async () => {
         const started = Date.now();
@@ -31,9 +32,11 @@ self.addEventListener('fetch', event => {
             const copy = response.clone();
             event.waitUntil(cache.put(event.request, copy).then(async () => {
                 // Repeated art releases must not accumulate every historical game pack on a phone.
-                const keys = await cache.keys();
-                const packs = keys.filter(key => /game-[a-f0-9]{64}\.pck(?:\.gz)?$/.test(key.url));
-                for (const old of packs.slice(0, Math.max(0, packs.length - 2))) await cache.delete(old);
+                if (pack) {
+                    const keys = await cache.keys();
+                    const packs = keys.filter(key => new URL(key.url).pathname.slice(BASE.length).match(PACK)?.[1] === pack[1]);
+                    for (const old of packs.slice(0, Math.max(0, packs.length - 2))) await cache.delete(old);
+                }
             }).catch(() => {}));
         }
         report('network');
