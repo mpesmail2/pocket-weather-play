@@ -1,14 +1,14 @@
 {
-  "commit": "f7541383da2c501e79a5340e77041339643a0456",
+  "commit": "eb49f7b18c0a58a6d9e705ede541155d32912898",
   "godot": "4.7.stable",
   "hosting": "github-pages",
   "engine": "engine-f5152f7d6acd",
   "engine_patches": [
     "pw-gl-buffer-vao-reuse-v1"
   ],
-  "pck": "game-74da86e160c98aafca03a0a0cfc299ed3a7efb199bb5a371838f740848b0decf.pck",
-  "pck_gzip": "game-74da86e160c98aafca03a0a0cfc299ed3a7efb199bb5a371838f740848b0decf.pck.gz",
-  "pck_sha256": "74da86e160c98aafca03a0a0cfc299ed3a7efb199bb5a371838f740848b0decf",
+  "pck": "game-4790f6432fd4af8a257dec0960bbe2c5c26d82f3de1681e55d823dc80ee63ced.pck",
+  "pck_gzip": "game-4790f6432fd4af8a257dec0960bbe2c5c26d82f3de1681e55d823dc80ee63ced.pck.gz",
+  "pck_sha256": "4790f6432fd4af8a257dec0960bbe2c5c26d82f3de1681e55d823dc80ee63ced",
   "status": "work in progress; campaign approval and phone timing pending",
   "assets": {
     "engine-f5152f7d6acd.wasm": {
@@ -27,84 +27,84 @@
       "bytes": 2973,
       "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
     },
-    "game-74da86e160c98aafca03a0a0cfc299ed3a7efb199bb5a371838f740848b0decf.pck": {
+    "game-4790f6432fd4af8a257dec0960bbe2c5c26d82f3de1681e55d823dc80ee63ced.pck": {
       "bytes": 77712252,
-      "sha256": "74da86e160c98aafca03a0a0cfc299ed3a7efb199bb5a371838f740848b0decf"
+      "sha256": "4790f6432fd4af8a257dec0960bbe2c5c26d82f3de1681e55d823dc80ee63ced"
     },
-    "game-74da86e160c98aafca03a0a0cfc299ed3a7efb199bb5a371838f740848b0decf.pck.gz": {
-      "bytes": 72665038,
-      "sha256": "7e760a8b1e3224ff370b767697aaf6e784e561f504cfda139045ca9bb4c3d330"
+    "game-4790f6432fd4af8a257dec0960bbe2c5c26d82f3de1681e55d823dc80ee63ced.pck.gz": {
+      "bytes": 72665007,
+      "sha256": "65ff6385cdc3230723cb204bc883439b73c2fa723891774c1a55371f9f463e22"
     },
-    "world-2-33c7c3a2a35e7d149b090ea641b7617594ca8a46f1188ce055ae973cc316e071.pck": {
+    "world-2-435bff347718d425899afba1860ad96716e1388ded01f9cdd998fc9845274c6c.pck": {
       "bytes": 21238688,
-      "sha256": "33c7c3a2a35e7d149b090ea641b7617594ca8a46f1188ce055ae973cc316e071"
+      "sha256": "435bff347718d425899afba1860ad96716e1388ded01f9cdd998fc9845274c6c"
     },
-    "world-2-33c7c3a2a35e7d149b090ea641b7617594ca8a46f1188ce055ae973cc316e071.pck.gz": {
-      "bytes": 20745057,
-      "sha256": "be63d8152050e2fbbd93264f2b9ecb533d9a0998c05f95a37312d25d2c758c0a"
+    "world-2-435bff347718d425899afba1860ad96716e1388ded01f9cdd998fc9845274c6c.pck.gz": {
+      "bytes": 20745056,
+      "sha256": "701870f0c9e2c3044cd6392491e42673421e556e4df7716af6d45d2554caeff2"
     },
-    "world-3-7bbd36070e4dc9e414905915a179977710b5b0eaec626f60f687ef137e9e5ea1.pck": {
+    "world-3-a51925cff14a52be69e64ad474ec3c46fea2910037ae45397e330714daf28bb2.pck": {
       "bytes": 3176000,
-      "sha256": "7bbd36070e4dc9e414905915a179977710b5b0eaec626f60f687ef137e9e5ea1"
+      "sha256": "a51925cff14a52be69e64ad474ec3c46fea2910037ae45397e330714daf28bb2"
     },
-    "world-3-7bbd36070e4dc9e414905915a179977710b5b0eaec626f60f687ef137e9e5ea1.pck.gz": {
-      "bytes": 2643519,
-      "sha256": "5e767cf967222796f98fc7554b3a6ebc97891c175646b5ac08a4b03686047ade"
+    "world-3-a51925cff14a52be69e64ad474ec3c46fea2910037ae45397e330714daf28bb2.pck.gz": {
+      "bytes": 2643517,
+      "sha256": "0f5d3a4940d2828278c37c7247c1695c6657de3c4184b3dbbef6f131c9f61340"
     },
-    "world-4-2ee6bb158b7a56e894f3b375ae06a54df18c8e6cea48070e8d07e9f14d1c30a7.pck": {
+    "world-4-127e2e8438ad3dae4d567f7b3c5ce52ed77200a3b8ac49d91eea643b46e52696.pck": {
       "bytes": 1423872,
-      "sha256": "2ee6bb158b7a56e894f3b375ae06a54df18c8e6cea48070e8d07e9f14d1c30a7"
+      "sha256": "127e2e8438ad3dae4d567f7b3c5ce52ed77200a3b8ac49d91eea643b46e52696"
     },
-    "world-4-2ee6bb158b7a56e894f3b375ae06a54df18c8e6cea48070e8d07e9f14d1c30a7.pck.gz": {
-      "bytes": 1066976,
-      "sha256": "2a1761e733f018f64a8c596b891bb27d7c14c93daae1093d9c718f4a190fa17b"
+    "world-4-127e2e8438ad3dae4d567f7b3c5ce52ed77200a3b8ac49d91eea643b46e52696.pck.gz": {
+      "bytes": 1066978,
+      "sha256": "328617c8b97f61d34baeceba757289df7b4348b4a409c5f61e731a099f72748e"
     },
-    "world-5-8ad57b4dcf18b677dd1809e339d9999a2b477bf42d87e14af371770203b3db84.pck": {
+    "world-5-e66329ea6789f62d90154913b92ac9716a7d1cd49a1a9f90bf9606f0213299b5.pck": {
       "bytes": 520356,
-      "sha256": "8ad57b4dcf18b677dd1809e339d9999a2b477bf42d87e14af371770203b3db84"
+      "sha256": "e66329ea6789f62d90154913b92ac9716a7d1cd49a1a9f90bf9606f0213299b5"
     },
-    "world-5-8ad57b4dcf18b677dd1809e339d9999a2b477bf42d87e14af371770203b3db84.pck.gz": {
-      "bytes": 348139,
-      "sha256": "2e5c75ec84b69cfc5c1d1a067d68bed5068b1b89e2e9c1871a843093e4a4459e"
+    "world-5-e66329ea6789f62d90154913b92ac9716a7d1cd49a1a9f90bf9606f0213299b5.pck.gz": {
+      "bytes": 348134,
+      "sha256": "40ce1dd5e03985d00880ae6ff264e553c3694279e92abd815242dfab9d0f1531"
     },
-    "world-6-a8f09b42be97b0b49940d2f179f597ac31535ecb34cf812d0d1263e998360f8c.pck": {
+    "world-6-19bc08b594af19a14caf36a277b58a04504808b5f7580f7fef0d2b8aea169aec.pck": {
       "bytes": 625276,
-      "sha256": "a8f09b42be97b0b49940d2f179f597ac31535ecb34cf812d0d1263e998360f8c"
+      "sha256": "19bc08b594af19a14caf36a277b58a04504808b5f7580f7fef0d2b8aea169aec"
     },
-    "world-6-a8f09b42be97b0b49940d2f179f597ac31535ecb34cf812d0d1263e998360f8c.pck.gz": {
-      "bytes": 392486,
-      "sha256": "bec0a583c5c6b3ba6d21a72793ca68b496060ee791a378ab905f1aa0933dbb80"
+    "world-6-19bc08b594af19a14caf36a277b58a04504808b5f7580f7fef0d2b8aea169aec.pck.gz": {
+      "bytes": 392495,
+      "sha256": "3b1804be53f9f4e6c8d3cb48d92c8ae3919812a710dd0220bc008c3f57248856"
     }
   },
   "worlds": {
     "2": {
-      "file": "world-2-33c7c3a2a35e7d149b090ea641b7617594ca8a46f1188ce055ae973cc316e071.pck",
-      "gzip": "world-2-33c7c3a2a35e7d149b090ea641b7617594ca8a46f1188ce055ae973cc316e071.pck.gz",
-      "sha256": "33c7c3a2a35e7d149b090ea641b7617594ca8a46f1188ce055ae973cc316e071",
+      "file": "world-2-435bff347718d425899afba1860ad96716e1388ded01f9cdd998fc9845274c6c.pck",
+      "gzip": "world-2-435bff347718d425899afba1860ad96716e1388ded01f9cdd998fc9845274c6c.pck.gz",
+      "sha256": "435bff347718d425899afba1860ad96716e1388ded01f9cdd998fc9845274c6c",
       "bytes": 21238688
     },
     "3": {
-      "file": "world-3-7bbd36070e4dc9e414905915a179977710b5b0eaec626f60f687ef137e9e5ea1.pck",
-      "gzip": "world-3-7bbd36070e4dc9e414905915a179977710b5b0eaec626f60f687ef137e9e5ea1.pck.gz",
-      "sha256": "7bbd36070e4dc9e414905915a179977710b5b0eaec626f60f687ef137e9e5ea1",
+      "file": "world-3-a51925cff14a52be69e64ad474ec3c46fea2910037ae45397e330714daf28bb2.pck",
+      "gzip": "world-3-a51925cff14a52be69e64ad474ec3c46fea2910037ae45397e330714daf28bb2.pck.gz",
+      "sha256": "a51925cff14a52be69e64ad474ec3c46fea2910037ae45397e330714daf28bb2",
       "bytes": 3176000
     },
     "4": {
-      "file": "world-4-2ee6bb158b7a56e894f3b375ae06a54df18c8e6cea48070e8d07e9f14d1c30a7.pck",
-      "gzip": "world-4-2ee6bb158b7a56e894f3b375ae06a54df18c8e6cea48070e8d07e9f14d1c30a7.pck.gz",
-      "sha256": "2ee6bb158b7a56e894f3b375ae06a54df18c8e6cea48070e8d07e9f14d1c30a7",
+      "file": "world-4-127e2e8438ad3dae4d567f7b3c5ce52ed77200a3b8ac49d91eea643b46e52696.pck",
+      "gzip": "world-4-127e2e8438ad3dae4d567f7b3c5ce52ed77200a3b8ac49d91eea643b46e52696.pck.gz",
+      "sha256": "127e2e8438ad3dae4d567f7b3c5ce52ed77200a3b8ac49d91eea643b46e52696",
       "bytes": 1423872
     },
     "5": {
-      "file": "world-5-8ad57b4dcf18b677dd1809e339d9999a2b477bf42d87e14af371770203b3db84.pck",
-      "gzip": "world-5-8ad57b4dcf18b677dd1809e339d9999a2b477bf42d87e14af371770203b3db84.pck.gz",
-      "sha256": "8ad57b4dcf18b677dd1809e339d9999a2b477bf42d87e14af371770203b3db84",
+      "file": "world-5-e66329ea6789f62d90154913b92ac9716a7d1cd49a1a9f90bf9606f0213299b5.pck",
+      "gzip": "world-5-e66329ea6789f62d90154913b92ac9716a7d1cd49a1a9f90bf9606f0213299b5.pck.gz",
+      "sha256": "e66329ea6789f62d90154913b92ac9716a7d1cd49a1a9f90bf9606f0213299b5",
       "bytes": 520356
     },
     "6": {
-      "file": "world-6-a8f09b42be97b0b49940d2f179f597ac31535ecb34cf812d0d1263e998360f8c.pck",
-      "gzip": "world-6-a8f09b42be97b0b49940d2f179f597ac31535ecb34cf812d0d1263e998360f8c.pck.gz",
-      "sha256": "a8f09b42be97b0b49940d2f179f597ac31535ecb34cf812d0d1263e998360f8c",
+      "file": "world-6-19bc08b594af19a14caf36a277b58a04504808b5f7580f7fef0d2b8aea169aec.pck",
+      "gzip": "world-6-19bc08b594af19a14caf36a277b58a04504808b5f7580f7fef0d2b8aea169aec.pck.gz",
+      "sha256": "19bc08b594af19a14caf36a277b58a04504808b5f7580f7fef0d2b8aea169aec",
       "bytes": 625276
     }
   }
