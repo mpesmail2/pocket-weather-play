@@ -1,7 +1,7 @@
 /* Persistent immutable assets only; each GitHub Pages repository has its own scope. */
 const CACHE = 'pocket-weather-github-v1:' + self.registration.scope;
 const BASE = new URL(self.registration.scope).pathname;
-const PACK = /^(game|world-[2-6])-[a-f0-9]{64}\.pck(?:\.gz)?$/;
+const PACK = /^(game|world-[2-6]|shared-art)-[a-f0-9]{64}\.pck(?:\.gz)?$/;
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', event => {
