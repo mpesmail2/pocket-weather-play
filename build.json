@@ -1,14 +1,14 @@
 {
-  "commit": "3ed1a3fd004453a4cba77893f6e29d85a4c72396",
+  "commit": "1475bdb42674aad7703a0aeda5b2cac123c4ab5a",
   "godot": "4.7.stable",
   "hosting": "github-pages",
   "engine": "engine-f5152f7d6acd",
   "engine_patches": [
     "pw-gl-buffer-vao-reuse-v1"
   ],
-  "pck": "game-0549729ce0aadb25fd691cdc36605ef71554593cf60b629f0f42d9fd26f5ff2e.pck",
-  "pck_gzip": "game-0549729ce0aadb25fd691cdc36605ef71554593cf60b629f0f42d9fd26f5ff2e.pck.gz",
-  "pck_sha256": "0549729ce0aadb25fd691cdc36605ef71554593cf60b629f0f42d9fd26f5ff2e",
+  "pck": "game-81f184ca5384dd6e31c1f9f30a90bd47d39dca1b8bd811de94cadca31e174213.pck",
+  "pck_gzip": "game-81f184ca5384dd6e31c1f9f30a90bd47d39dca1b8bd811de94cadca31e174213.pck.gz",
+  "pck_sha256": "81f184ca5384dd6e31c1f9f30a90bd47d39dca1b8bd811de94cadca31e174213",
   "status": "work in progress; campaign approval and phone timing pending",
   "assets": {
     "engine-f5152f7d6acd.wasm": {
@@ -27,13 +27,13 @@
       "bytes": 2973,
       "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
     },
-    "game-0549729ce0aadb25fd691cdc36605ef71554593cf60b629f0f42d9fd26f5ff2e.pck": {
-      "bytes": 104475744,
-      "sha256": "0549729ce0aadb25fd691cdc36605ef71554593cf60b629f0f42d9fd26f5ff2e"
+    "game-81f184ca5384dd6e31c1f9f30a90bd47d39dca1b8bd811de94cadca31e174213.pck": {
+      "bytes": 104568176,
+      "sha256": "81f184ca5384dd6e31c1f9f30a90bd47d39dca1b8bd811de94cadca31e174213"
     },
-    "game-0549729ce0aadb25fd691cdc36605ef71554593cf60b629f0f42d9fd26f5ff2e.pck.gz": {
-      "bytes": 97860821,
-      "sha256": "9e0293675b41083fff3ded7dbac45f35f04c3f62e2419a9067fadba814039ee0"
+    "game-81f184ca5384dd6e31c1f9f30a90bd47d39dca1b8bd811de94cadca31e174213.pck.gz": {
+      "bytes": 97877448,
+      "sha256": "e4fc29c22b6cd7419594a221220618e435b81aa620ae4195ad119de3355c73a9"
     }
   }
 }
